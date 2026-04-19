@@ -1,0 +1,14 @@
+// サイト側のパディング消す
+.ex-details {
+    padding: 0;
+}
+
+// details展開ボタン[+][-]を消す
+summary.ex-summary::before {
+    content: none !important;
+}
+
+// 未展開は下線を引く
+details.ex-details:not([open])>summary.ex-summary>:is(h1, h2, h3, h4, h5, h6) {
+    text-decoration: underline 2px;
+}

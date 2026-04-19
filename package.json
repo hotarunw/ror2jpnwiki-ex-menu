@@ -1,0 +1,26 @@
+{
+  "name": "ror2jpnwiki-ex-menu",
+  "author": "hotarunw",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Risk of Rain 2 日本語攻略Wikiの左サイドバーを勝手に改造する",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vue-tsc -b && vite preview"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@motemen/pokemon-data": "^9.5.0",
+    "eslint": "^10.2.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.5.0",
+    "prettier": "3.8.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.58.2",
+    "vite": "^7.3.2",
+    "vite-plugin-monkey": "^7.1.9"
+  }
+}
