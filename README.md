@@ -1,7 +1,7 @@
 # ror2jpnwiki-ex-menu
 
 [![Static Badge](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/hotarunw/ror2jpnwiki-ex-menu)
-[![Static Badge](https://img.shields.io/badge/GreasyFork-install-orange?logo=greasyfork)]() TODO: リンク更新
+[![Static Badge](https://img.shields.io/badge/GreasyFork-install-orange?logo=greasyfork)](https://greasyfork.org/ja/scripts/574525-ror2jpnwiki-ex-menu)
 
 Risk of Rain 2日本語攻略Wikiの左サイドバーを勝手に改造する。
 
